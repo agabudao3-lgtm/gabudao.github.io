@@ -289,7 +289,6 @@
   var modalSummary = document.getElementById('modalSummary');
   var modalHighlights = document.getElementById('modalHighlights');
   var modalTags = document.getElementById('modalTags');
-  var modalGithub = document.getElementById('modalGithub');
   var lastFocusedEl = null;
 
   function openProjectModal(key) {
@@ -302,7 +301,6 @@
     modalCategory.textContent = data.category;
     modalTitle.textContent = data.title;
     modalSummary.textContent = data.summary;
-    modalGithub.href = data.github;
 
     modalHighlights.innerHTML = '';
     data.highlights.forEach(function (item) {
