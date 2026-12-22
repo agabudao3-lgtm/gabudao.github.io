@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Aaron Gabudao — IT student and aspiring full-stack developer building clean, useful, and thoughtful digital experiences.">
+  <meta name="theme-color" content="#080b12" id="themeColorMeta">
+  <title>Aaron Gabudao | Developer Portfolio</title>
+  <link rel="canonical" href="https://gabudao.tech/">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23080b12'/%3E%3Crect x='2' y='2' width='60' height='60' rx='14' fill='none' stroke='%238b7cff' stroke-opacity='.45' stroke-width='2'/%3E%3Ctext x='50%25' y='55%25' text-anchor='middle' dominant-baseline='middle' font-family='monospace' font-weight='700' font-size='28' fill='%23f3f6fc'%3EA%3Ctspan fill='%2365e6d2'%3E.%3C/tspan%3E%3C/text%3E%3C/svg%3E">
+
+  <!-- Open Graph / Social Preview -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://gabudao.tech/">
+  <meta property="og:title" content="Aaron Gabudao | Developer Portfolio">
+  <meta property="og:description" content="IT student and aspiring full-stack developer building clean, useful, and thoughtful digital experiences.">
+  <meta property="og:image" content="https://gabudao.tech/assets/images/webmockup.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:url" content="https://gabudao.tech/">
+  <meta name="twitter:title" content="Aaron Gabudao | Developer Portfolio">
+  <meta name="twitter:description" content="IT student and aspiring full-stack developer building clean, useful, and thoughtful digital experiences.">
+  <meta name="twitter:image" content="https://gabudao.tech/assets/images/webmockup.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+
+  <!-- Apply saved theme before first paint to avoid a flash -->
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('theme');
+        if (saved === 'light' || saved === 'dark') {
+          document.documentElement.setAttribute('data-theme', saved);
+        }
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#top">Skip to main content</a>
+  <div class="ambient" aria-hidden="true">
+    <span class="ambient-glow ambient-purple"></span>
+    <span class="ambient-glow ambient-teal"></span>
+    <span class="ambient-grid"></span>
+  </div>
+
+  <!-- ================= NAVBAR ================= -->
+  <header class="site-nav" id="siteNav">
+    <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+    <div class="nav-inner">
+      <a class="brand" href="#top" aria-label="Aaron Gabudao — home">
+        <span class="brand-mark">A<span>.</span></span>
+        <span class="brand-name">AARON GABUDAO</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a class="nav-link" href="#about">About</a>
+        <a class="nav-link" href="#skills">Skills</a>
+        <a class="nav-link" href="#projects">Projects</a>
+        <a class="nav-link" href="#education">Education</a>
+        <a class="nav-link" href="#credentials">Credentials</a>
+
+        <button class="theme-toggle js-theme-toggle" type="button" aria-label="Switch to light mode" aria-pressed="false" title="Toggle theme">
+          <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3c.2 0 .4 0 .6.02A7 7 0 0 0 21 12.17c0 .21.01.41 0 .62Z"/>
+          </svg>
+          <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2.2M12 19.8V22M4.22 4.22l1.55 1.55M18.23 18.23l1.55 1.55M2 12h2.2M19.8 12H22M4.22 19.78l1.55-1.55M18.23 5.77l1.55-1.55"/>
+          </svg>
+        </button>
+
+        <a class="btn btn-primary btn-small" href="#contact">
+          <span>Let's talk</span>
+          <span aria-hidden="true">↗</span>
+        </a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="theme-toggle js-theme-toggle" type="button" aria-label="Switch to light mode" aria-pressed="false" title="Toggle theme">
+          <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3c.2 0 .4 0 .6.02A7 7 0 0 0 21 12.17c0 .21.01.41 0 .62Z"/>
+          </svg>
+          <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2.2M12 19.8V22M4.22 4.22l1.55 1.55M18.23 18.23l1.55 1.55M2 12h2.2M19.8 12H22M4.22 19.78l1.55-1.55M18.23 5.77l1.55-1.55"/>
+          </svg>
+        </button>
+        <button class="hamburger" id="menuBtn" type="button" aria-label="Open menu" aria-controls="mobileMenu" aria-expanded="false">
+          <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#education">Education</a>
+      <a href="#credentials">Credentials</a>
+      <a class="btn btn-primary btn-block" href="#contact">Let's talk <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- ================= HERO ================= -->
+    <section class="hero" aria-label="Introduction">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="reveal">
+            <span class="status-badge"><span class="status-dot" aria-hidden="true"></span>Open to learning &amp; opportunities</span>
+          </div>
+
+          <p class="reveal delay-1 hello">Hello, I'm</p>
+          <h1 class="reveal delay-2 hero-title">Aaron <span class="grad-text">Gabudao.</span></h1>
+
+          <p class="reveal delay-2 typed-line">
+            <span class="typed-prefix">I build</span>
+            <span class="typed-text" id="typedText">web experiences.</span><span class="typed-caret" aria-hidden="true"></span>
+          </p>
+
+          <p class="reveal delay-3 hero-bio">
+            An IT student and aspiring full-stack developer who enjoys turning ideas into clean, useful, and thoughtful digital experiences.
+          </p>
+
+          <div class="reveal delay-4 hero-buttons">
+            <a class="btn btn-primary" href="#projects">Explore my work <span aria-hidden="true">↗</span></a>
+            <a class="btn btn-ghost" href="#contact">Get in touch</a>
+          </div>
+
+          <div class="reveal delay-4 hero-meta">
+            <span>Science City of Muñoz, Nueva Ecija Philippines</span>
+            <span class="meta-sep" aria-hidden="true">·</span>
+            <span>Web Dev · C++ · Python · Networking · IoT</span>
+          </div>
+        </div>
+
+        <div class="reveal delay-2 hero-visual">
+          <div class="code-stage">
+            <div class="orbit orbit-one" aria-hidden="true"></div>
+            <div class="orbit orbit-two" aria-hidden="true"></div>
+
+            <div class="code-window">
+              <div class="code-chrome">
+                <span class="traffic red"></span><span class="traffic yellow"></span><span class="traffic green"></span>
+                <div class="code-tabs" role="tablist" aria-label="Developer profile snippets">
+                  <button class="code-tab active" type="button" data-code-tab="php" role="tab" aria-selected="true">developer.php</button>
+                  <button class="code-tab" type="button" data-code-tab="json" role="tab" aria-selected="false">stack.json</button>
+                </div>
+              </div>
+              <div class="code-body" data-code-panel="php">
+<pre><code><span class="tok-keyword">&lt;?php</span>
+
+<span class="tok-variable">$developer</span> <span class="tok-punct">=</span> <span class="tok-punct">[</span>
+    <span class="tok-prop">'name'</span>    <span class="tok-punct">=&gt;</span> <span class="tok-string">'Aaron Gabudao'</span><span class="tok-punct">,</span>
+    <span class="tok-prop">'role'</span>    <span class="tok-punct">=&gt;</span> <span class="tok-string">'Full-Stack &amp; IT'</span><span class="tok-punct">,</span>
+    <span class="tok-prop">'school'</span>  <span class="tok-punct">=&gt;</span> <span class="tok-string">'CLSU · BSIT 2027'</span><span class="tok-punct">,</span>
+    <span class="tok-prop">'mindset'</span> <span class="tok-punct">=&gt;</span> <span class="tok-string">'Always learning'</span>
+<span class="tok-punct">];</span>
+
+<span class="tok-func">echo</span> <span class="tok-string">"Let's build something."</span><span class="tok-punct">;</span></code></pre>
+              </div>
+              <div class="code-body" data-code-panel="json" hidden>
+<pre><code><span class="tok-punct">{</span>
+  <span class="tok-prop">"web"</span><span class="tok-punct">:</span> <span class="tok-punct">[</span><span class="tok-string">"HTML/CSS"</span><span class="tok-punct">,</span> <span class="tok-string">"PHP"</span><span class="tok-punct">,</span> <span class="tok-string">"React"</span><span class="tok-punct">,</span> <span class="tok-string">"MySQL"</span><span class="tok-punct">],</span>
+  <span class="tok-prop">"systems"</span><span class="tok-punct">:</span> <span class="tok-punct">[</span><span class="tok-string">"C++"</span><span class="tok-punct">,</span> <span class="tok-string">"Python"</span><span class="tok-punct">,</span> <span class="tok-string">"pfSense"</span><span class="tok-punct">],</span>
+  <span class="tok-prop">"iot"</span><span class="tok-punct">:</span> <span class="tok-punct">[</span><span class="tok-string">"Arduino Uno"</span><span class="tok-punct">,</span> <span class="tok-string">"Sensors"</span><span class="tok-punct">],</span>
+  <span class="tok-prop">"badges"</span><span class="tok-punct">:</span> <span class="tok-string">"5 Verified (AWS &amp; Cisco)"</span>
+<span class="tok-punct">}</span></code></pre>
+              </div>
+            </div>
+
+            <div class="float-chip chip-creative" aria-hidden="true">
+              <span class="chip-icon mint">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/></svg>
+              </span>
+              Creative thinking
+            </div>
+            <div class="float-chip chip-clean" aria-hidden="true">
+              <span class="chip-icon purple">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/><line x1="14" y1="4" x2="10" y2="20"/></svg>
+              </span>
+              Clean code
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= AT A GLANCE STRIP ================= -->
+    <section class="glance-strip" aria-label="At a glance">
+      <div class="container glance-grid">
+        <div class="glance-item">
+          <span class="glance-value">BSIT</span>
+          <span class="glance-label">CLSU · Class of 2027</span>
+        </div>
+        <div class="glance-item">
+          <span class="glance-value">4+</span>
+          <span class="glance-label">Shipped &amp; Lab Projects</span>
+        </div>
+        <div class="glance-item">
+          <span class="glance-value">5</span>
+          <span class="glance-label">Verified Credly Badges</span>
+        </div>
+        <div class="glance-item">
+          <span class="glance-value">Full-Stack</span>
+          <span class="glance-label">Web · Networking · IoT</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 01 / ABOUT ================= -->
+    <section class="section" id="about">
+      <div class="container">
+        <p class="section-label reveal"><span class="label-num">01 /</span> About</p>
+        <div class="section-head reveal">
+          <h2 class="section-title">A little about me</h2>
+          <p class="section-lead">
+            I'm Aaron Gabudao, a BSIT student at <strong>Central Luzon State University</strong>, expected to graduate in 2027. I build web applications, explore software development, and enjoy turning ideas into useful, thoughtful digital experiences.
+          </p>
+          <p class="section-body">
+            My work also reaches into networking and embedded systems projects — from offline learning platforms with pfSense to Wi-Fi monitoring and Arduino-based prototypes. Every build is a chance to learn something new and sharpen the craft.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 02 / TOOLKIT ================= -->
+    <section class="section section-tint" id="skills">
+      <div class="container">
+        <p class="section-label reveal"><span class="label-num">02 /</span> Toolkit</p>
+        <div class="section-head section-head-row reveal">
+          <div>
+            <h2 class="section-title">Technical skills</h2>
+            <p class="section-lead">A practical toolkit shaped by coursework, labs, and a habit of learning by building.</p>
+          </div>
+          <span class="mono-note">Always learning / always improving</span>
+        </div>
+
+        <div class="skills-grid skills-bento">
+          <div class="skill-group reveal">
+            <div class="skill-group-head">
+              <h3>Web &amp; App Development</h3>
+              <span class="skill-num">01</span>
+            </div>
+            <p class="skill-desc">Responsive interfaces, server-rendered backends, and relational databases.</p>
+            <ul class="skill-pills">
+              <li>HTML5</li>
+              <li>CSS3</li>
+              <li>JavaScript</li>
+              <li>PHP</li>
+              <li>React / Next.js</li>
+              <li>Flutter</li>
+              <li>MySQL</li>
+            </ul>
+          </div>
+          <div class="skill-group reveal delay-1">
+            <div class="skill-group-head">
+              <h3>Programming &amp; Logic</h3>
+              <span class="skill-num">02</span>
+            </div>
+            <p class="skill-desc">Structured problem-solving, console systems, and automation scripting.</p>
+            <ul class="skill-pills">
+              <li>C++</li>
+              <li>Python</li>
+              <li>File Handling</li>
+              <li>Data Structures</li>
+            </ul>
+          </div>
+          <div class="skill-group reveal delay-2">
+            <div class="skill-group-head">
+              <h3>Networking &amp; Cloud</h3>
+              <span class="skill-num">03</span>
+            </div>
+            <p class="skill-desc">Offline-first captive portals, campus Wi-Fi diagnostics, and AWS cloud basics.</p>
+            <ul class="skill-pills">
+              <li>Networking</li>
+              <li>Cisco Packet Tracer</li>
+              <li>pfSense</li>
+              <li>Captive Portal</li>
+              <li>AWS Foundations</li>
+            </ul>
+          </div>
+          <div class="skill-group reveal delay-3">
+            <div class="skill-group-head">
+              <h3>Embedded Systems / IoT</h3>
+              <span class="skill-num">04</span>
+            </div>
+            <p class="skill-desc">Microcontroller prototyping with ultrasonic sensing and servo actuation.</p>
+            <ul class="skill-pills">
+              <li>Arduino Uno</li>
+              <li>HC-SR04 Ultrasonic</li>
+              <li>Servo Actuation</li>
+              <li>Hardware &amp; Sensors</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 03 / SELECTED WORK ================= -->
+    <section class="section" id="projects">
+      <div class="container">
+        <p class="section-label reveal"><span class="label-num">03 /</span> Selected Work</p>
+        <div class="section-head section-head-row reveal">
+          <div>
+            <h2 class="section-title">Projects</h2>
+            <p class="section-lead">A small selection of work that reflects how I think, build, and keep learning.</p>
+          </div>
+          <a class="text-link" href="https://github.com/agabudao3-lgtm" target="_blank" rel="noopener noreferrer">View GitHub profile <span aria-hidden="true">↗</span></a>
+        </div>
+
+        <div class="project-filters reveal" role="tablist" aria-label="Filter projects by category">
+          <button class="filter-btn active" type="button" data-filter="all" role="tab" aria-selected="true">All <span class="filter-count">4</span></button>
+          <button class="filter-btn" type="button" data-filter="web-network" role="tab" aria-selected="false">Web &amp; Networking <span class="filter-count">2</span></button>
+          <button class="filter-btn" type="button" data-filter="programming" role="tab" aria-selected="false">Programming <span class="filter-count">1</span></button>
+          <button class="filter-btn" type="button" data-filter="iot" role="tab" aria-selected="false">IoT / Hardware <span class="filter-count">1</span></button>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card reveal" data-category="programming" data-project="airline">
+            <div class="project-visual visual-airline">
+              <img src="assets/images/airline.png" alt="Airline Reservation System Preview" class="project-img" loading="lazy">
+              <span class="visual-grid" aria-hidden="true"></span>
+              <span class="visual-index">01</span>
+              <span class="visual-type">✈ C++ Programming</span>
+            </div>
+            <div class="project-info">
+              <div class="project-top">
+                <h3>Airline Reservation System</h3>
+              </div>
+              <p>Passenger management, flight selection, seat reservation, booking, payment computation, and cancellation.</p>
+              <div class="tags">
+                <span>C++</span><span>Console App</span><span>File Handling</span>
+              </div>
+              <div class="project-links">
+                <button class="project-detail-btn primary" type="button" data-open-project="airline">Case study <span aria-hidden="true">→</span></button>
+                <a href="https://github.com/agabudao3-lgtm" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal delay-1" data-category="web-network" data-project="offlinehub">
+            <div class="project-visual visual-hub">
+              <img src="assets/images/offlinehub.png" alt="Digital Offline Learning Hub Preview" class="project-img" loading="lazy">
+              <span class="visual-grid" aria-hidden="true"></span>
+              <span class="visual-index">02</span>
+              <span class="visual-type">◈ Capstone Project</span>
+            </div>
+            <div class="project-info">
+              <div class="project-top">
+                <h3>Digital Offline Learning Hub</h3>
+              </div>
+              <p>Offline educational platform with pfSense Captive Portal, delivering DepEd modules and video lessons without internet dependency for Carranglan National High School.</p>
+              <div class="tags">
+                <span>pfSense</span><span>Captive Portal</span><span>Networking</span><span>Offline Web</span>
+              </div>
+              <div class="project-links">
+                <button class="project-detail-btn primary" type="button" data-open-project="offlinehub">Case study <span aria-hidden="true">→</span></button>
+                <a href="https://github.com/agabudao3-lgtm" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal delay-2" data-category="web-network" data-project="campuswifi">
+            <div class="project-visual visual-wifi">
+              <img src="assets/images/campuswifi.png" alt="CLSU Wi-Fi Monitoring Prototype Preview" class="project-img" loading="lazy">
+              <span class="visual-grid" aria-hidden="true"></span>
+              <span class="visual-index">03</span>
+              <span class="visual-type">⌁ Networking Project</span>
+            </div>
+            <div class="project-info">
+              <div class="project-top">
+                <h3>CLSU Wi-Fi Monitoring Prototype</h3>
+              </div>
+              <p>Campus Wi-Fi map, real-time AP connection status indicators, and network issue reporting system.</p>
+              <div class="tags">
+                <span>Networking</span><span>Wi-Fi Mapping</span><span>HTML</span><span>CSS</span><span>JavaScript</span>
+              </div>
+              <div class="project-links">
+                <button class="project-detail-btn primary" type="button" data-open-project="campuswifi">Case study <span aria-hidden="true">→</span></button>
+                <a href="https://github.com/agabudao3-lgtm" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal delay-3" data-category="iot" data-project="arduino">
+            <div class="project-visual visual-arduino">
+              <img src="assets/images/arduino.png" alt="Automated Spray Dispenser Preview" class="project-img" loading="lazy">
+              <span class="visual-grid" aria-hidden="true"></span>
+              <span class="visual-index">04</span>
+              <span class="visual-type">⚙ Embedded Systems / IoT</span>
+            </div>
+            <div class="project-info">
+              <div class="project-top">
+                <h3>Automated Spray Dispenser</h3>
+              </div>
+              <p>Contactless automated spray mechanism using Arduino Uno, HC-SR04 ultrasonic sensor for distance detection, and micro servo trigger actuation.</p>
+              <div class="tags">
+                <span>Arduino Uno</span><span>C++</span><span>HC-SR04</span><span>Servo Motor</span><span>IoT</span>
+              </div>
+              <div class="project-links">
+                <button class="project-detail-btn primary" type="button" data-open-project="arduino">Case study <span aria-hidden="true">→</span></button>
+                <a href="https://github.com/agabudao3-lgtm" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <p class="mono-note reveal">// More projects in progress — this space grows with me.</p>
+      </div>
+    </section>
+
+    <!-- ================= 04 / BACKGROUND ================= -->
+    <section class="section section-tint" id="education">
+      <div class="container">
+        <p class="section-label reveal"><span class="label-num">04 /</span> Background</p>
+        <div class="section-head reveal">
+          <h2 class="section-title">Education</h2>
+          <p class="section-lead">Building a strong foundation in information technology and problem-solving.</p>
+        </div>
+
+        <div class="edu-grid">
+          <div class="edu-block reveal">
+            <p class="mono-note">Degree</p>
+            <h3 class="edu-school">Central Luzon State University</h3>
+            <p class="edu-degree">Bachelor of Science in Information Technology (BSIT)</p>
+            <div class="pills">
+              <span>Web Development</span>
+              <span>Networking</span>
+              <span>Systems</span>
+            </div>
+            <p class="edu-copy">
+              Building a foundation in software development, web applications, and network systems — then applying classroom concepts to practical projects.
+            </p>
+            <div class="graduation">
+              <span class="graduation-year">2027</span>
+              <span class="graduation-label">Expected<br>Graduation</span>
+            </div>
+          </div>
+
+          <div class="edu-block reveal delay-1">
+            <p class="mono-note">Featured Highlight</p>
+            <div class="capstone-card">
+              <span class="capstone-label">Featured Capstone</span>
+              <div class="capstone-thumb">
+                <img src="assets/images/offlinehub.png" alt="Digital Offline Learning Hub preview">
+              </div>
+              <h3 class="capstone-title">Digital Offline Learning Hub</h3>
+              <p class="capstone-copy">Offline educational platform with pfSense Captive Portal.</p>
+              <div class="tags">
+                <span>pfSense</span><span>Captive Portal</span><span>Networking</span>
+              </div>
+              <button class="text-link project-detail-btn" type="button" data-open-project="offlinehub">Read case study <span aria-hidden="true">→</span></button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 05 / VERIFIED ================= -->
+    <section class="section" id="credentials">
+      <div class="container">
+        <p class="section-label reveal"><span class="label-num">05 /</span> Verified</p>
+        <div class="section-head reveal">
+          <h2 class="section-title">Credentials</h2>
+          <p class="section-lead">Certificates and badges marking the learning milestones along the way.</p>
+        </div>
+
+        <div class="credentials-grid credentials-grid--editorial">
+          <article class="credential reveal">
+            <div class="credential-head">
+              <img class="credential-img" src="https://images.credly.com/images/e3541a0c-dd4a-4820-8052-5001006efc85/linkedin_thumb_blob" alt="AWS Academy Graduate - Cloud Foundations badge" loading="lazy">
+              <span class="credential-badge">Verified · Credly</span>
+            </div>
+            <h3>AWS Academy Graduate — Cloud Foundations</h3>
+            <p class="credential-issuer">Amazon Web Services Training and Certification</p>
+            <p class="credential-copy">Completed the AWS Academy Cloud Foundations training course covering core cloud computing concepts, security, architecture, and AWS services.</p>
+            <a class="text-link" href="https://www.credly.com/badges/c95b128a-8b2b-44f8-a735-7fd4fa4ecbe2/public_url" target="_blank" rel="noopener noreferrer">Verify on Credly <span aria-hidden="true">↗</span></a>
+          </article>
+
+          <article class="credential reveal delay-1">
+            <div class="credential-head">
+              <img class="credential-img" src="https://images.credly.com/images/a42c5fcd-6617-429c-b4a9-8805310e0b10/linkedin_thumb_blob" alt="Security and Connectivity Support badge" loading="lazy">
+              <span class="credential-badge">Verified · Credly</span>
+            </div>
+            <h3>Security and Connectivity Support</h3>
+            <p class="credential-issuer">Cisco</p>
+            <p class="credential-copy">Practical skills in device setup, ports and cabling, connectivity troubleshooting, basic networking concepts, and cybersecurity awareness.</p>
+            <a class="text-link" href="https://www.credly.com/badges/62b82910-59e2-451f-9561-f1b2d52c4070/public_url" target="_blank" rel="noopener noreferrer">Verify on Credly <span aria-hidden="true">↗</span></a>
+          </article>
+
+          <article class="credential reveal delay-2">
+            <div class="credential-head">
+              <img class="credential-img" src="https://images.credly.com/images/e2d12302-10f9-40d4-8ff1-066a7008b61d/linkedin_thumb_blob" alt="Introduction to Modern AI badge" loading="lazy">
+              <span class="credential-badge">Verified · Credly</span>
+            </div>
+            <h3>Introduction to Modern AI</h3>
+            <p class="credential-issuer">Cisco</p>
+            <p class="credential-copy">Verified completion covering modern AI fundamentals, practical AI-enabled applications, and effective chatbot prompting techniques.</p>
+            <a class="text-link" href="https://www.credly.com/badges/f623df24-6d7a-44fe-9260-41cb19027262/public_url" target="_blank" rel="noopener noreferrer">Verify on Credly <span aria-hidden="true">↗</span></a>
+          </article>
+
+          <article class="credential reveal">
+            <div class="credential-head">
+              <img class="credential-img" src="https://images.credly.com/images/474a03c6-b5e1-44df-b313-adf0fed6c531/linkedin_thumb_blob" alt="IT Customer Support Basics badge" loading="lazy">
+              <span class="credential-badge">Verified · Credly</span>
+            </div>
+            <h3>IT Customer Support Basics</h3>
+            <p class="credential-issuer">Cisco</p>
+            <p class="credential-copy">Foundational knowledge in help desk operations, remote troubleshooting, technical communication, and industry-standard support workflows.</p>
+            <a class="text-link" href="https://www.credly.com/badges/029a6533-10db-4ace-b764-979b65af8028/public_url" target="_blank" rel="noopener noreferrer">Verify on Credly <span aria-hidden="true">↗</span></a>
+          </article>
+
+          <article class="credential reveal delay-1">
+            <div class="credential-head">
+              <img class="credential-img" src="https://images.credly.com/images/37b16109-9083-4b08-8eec-b9d8f4bb88a8/linkedin_thumb_image.png" alt="Creating Compelling Reports badge" loading="lazy">
+              <span class="credential-badge">Verified · Credly</span>
+            </div>
+            <h3>Creating Compelling Reports</h3>
+            <p class="credential-issuer">Cisco</p>
+            <p class="credential-copy">Student-level credential verifying business report writing, audience-focused tone, organizational structure, and scenario-based communication.</p>
+            <a class="text-link" href="https://www.credly.com/badges/92339166-a6fa-4f10-921d-2f0025369676/public_url" target="_blank" rel="noopener noreferrer">Verify on Credly <span aria-hidden="true">↗</span></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 06 / CONTACT ================= -->
+    <section class="section section-tint" id="contact">
+      <div class="container">
+        <p class="section-label reveal"><span class="label-num">06 /</span> Contact</p>
+        <h2 class="section-title contact-title reveal">Let's build something together.</h2>
+
+        <div class="contact-grid">
+          <div class="contact-intro reveal">
+            <p class="mono-note">Start a conversation</p>
+            <a class="contact-email" href="mailto:agabudao3@gmail.com">agabudao3@gmail.com</a>
+            <p class="contact-copy">
+              Got an idea, a project, or an opportunity? My inbox is open — whether it's an internship, a freelance build, or just a friendly hello.
+            </p>
+            <div class="contact-actions">
+              <a class="btn btn-primary" href="mailto:agabudao3@gmail.com">Say hello <span aria-hidden="true">↗</span></a>
+              <button class="btn btn-ghost" id="copyEmailBtn" type="button" data-email="agabudao3@gmail.com">Copy email</button>
+            </div>
+          </div>
+
+          <div class="contact-details reveal delay-1">
+            <div class="contact-row">
+              <span class="contact-label">GitHub</span>
+              <div class="contact-value">
+                <a href="https://github.com/agabudao3-lgtm" target="_blank" rel="noopener noreferrer">https://github.com/agabudao3-lgtm</a>
+                <span class="contact-sub">@agabudao3-lgtm</span>
+              </div>
+            </div>
+            <div class="contact-row">
+              <span class="contact-label">Location</span>
+              <div class="contact-value">Science City of Muñoz, Nueva Ecija, Philippines</div>
+            </div>
+            <div class="contact-row">
+              <span class="contact-label">Working Style</span>
+              <div class="contact-value">Remote-friendly <span class="dot-sep">·</span> open to on-site</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span class="footer-brand">A. <span>AARON GABUDAO</span></span>
+      <span class="footer-note">Designed &amp; built with care. <span id="year">2026</span> © Aaron Gabudao</span>
+      <a class="footer-top" href="#top">Back to top <span aria-hidden="true">↑</span></a>
+    </div>
+  </footer>
+
+  <!-- ================= PROJECT CASE STUDY MODAL ================= -->
+  <div class="modal-backdrop" id="projectModal" hidden aria-hidden="true">
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="modalClose" type="button" aria-label="Close case study">✕</button>
+      <div class="modal-media">
+        <img id="modalImg" src="" alt="">
+        <span class="modal-badge" id="modalCategory"></span>
+      </div>
+      <div class="modal-body">
+        <h3 class="modal-title" id="modalTitle"></h3>
+        <p class="modal-summary" id="modalSummary"></p>
+        <div class="modal-highlights">
+          <p class="mono-note">Key highlights</p>
+          <ul id="modalHighlights"></ul>
+        </div>
+        <div class="tags" id="modalTags"></div>
+        <div class="modal-footer">
+          <a class="btn btn-primary btn-small" id="modalGithub" href="https://github.com/agabudao3-lgtm" target="_blank" rel="noopener noreferrer">View on GitHub <span aria-hidden="true">↗</span></a>
+          <button class="btn btn-ghost btn-small" id="modalDoneBtn" type="button">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
