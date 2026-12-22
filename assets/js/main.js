@@ -234,7 +234,7 @@
         'Persistent record storage using C++ file handling streams'
       ],
       tags: ['C++', 'Console App', 'File Handling', 'Data Structures'],
-      github: 'https://github.com/agabudao3-lgtm'
+      github: 'https://github.com/aarongabudao'
     },
     offlinehub: {
       title: 'Digital Offline Learning Hub',
@@ -248,7 +248,7 @@
         'Designed for low-connectivity communities to bridge digital access gaps'
       ],
       tags: ['pfSense', 'Captive Portal', 'Networking', 'Offline Web'],
-      github: 'https://github.com/agabudao3-lgtm'
+      github: 'https://github.com/aarongabudao'
     },
     campuswifi: {
       title: 'CLSU Wi-Fi Monitoring Prototype',
@@ -262,7 +262,7 @@
         'Responsive front-end built with semantic HTML, CSS, and JavaScript'
       ],
       tags: ['Networking', 'Wi-Fi Mapping', 'HTML', 'CSS', 'JavaScript'],
-      github: 'https://github.com/agabudao3-lgtm'
+      github: 'https://github.com/aarongabudao'
     },
     arduino: {
       title: 'Automated Spray Dispenser',
@@ -276,7 +276,7 @@
         'Compact, practical hardware-software integration prototype'
       ],
       tags: ['Arduino Uno', 'C++', 'HC-SR04', 'Servo Motor', 'IoT'],
-      github: 'https://github.com/agabudao3-lgtm'
+      github: 'https://github.com/aarongabudao'
     }
   };
 
